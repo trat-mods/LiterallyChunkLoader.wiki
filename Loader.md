@@ -15,7 +15,7 @@ The path of the data is:  `mods/literally_chunk_loader/<WorldName>/chunks.data`
 `/forceload query` 
 * Remember that its always possible to *hard reset* the force loaded chunks with the Minecraft command:  
 `/forceload remove all`   
-**Warning**: this command will remove all the force loaded chunks indipendently of the state of all the Loaders in the map
+**Warning**: this command will remove all the force loaded chunks indipendently of the state of all the Loaders in the whole map
 
 ---
 
