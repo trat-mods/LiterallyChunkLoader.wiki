@@ -4,7 +4,7 @@ The Loader will keep an area of **5x5** chunks force loaded, that means that eve
 It is not possible to place multiple Loaders in areas that overlap themselves.
 A Loader can be active or inactive.   
 
-Data are stored on the physical server side, that means that in a multiplier enviroment only the physical server will have stored the data of the chunks that need to be force loaded.  
+Data are stored on the physical server side, that means that in a multiplayer enviroment only the physical server will have stored the data of the chunks that need to be force loaded.  
 The path of the data is:  `mods/literally_chunk_loader/<WorldName>/chunks.data`
 
 
