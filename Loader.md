@@ -6,6 +6,15 @@ A Loader can be active or inactive.
 
 Datas are stored on the physical server side, that means that in a multiplier enviroment only the physical server will have stored the data of the chunks that need to be force loaded.  
 
+**Loaders can be picked up only with Silk Touch enchantement**
+
+**Tips**    
+* To retrieve the currently active force loaded chunks, use the Minecraft command:   
+`/forceload query` 
+* Remember that its always possible to *hard reset* the force loaded chunks with the Minecraft command:  
+`/forceload remove all`   
+**Warning**: this command will remove all the force loaded chunks indipendently of the state of all the Loaders in the map
+
 ---
 
 ## Recipe
