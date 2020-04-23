@@ -1,6 +1,6 @@
 # Loader  
 This mod is implemented by extending and tweaking the Vanilla functionalities of force loading, making it light and fast.  
-The Loader will keep an area **5x5** chunks force loaded, that means that every game mechanics will remain active in that area.
+The Loader will keep an area of **5x5** chunks force loaded, that means that every game mechanics will remain active in that area.
 It is not possible to place multiple Loaders in areas that overlap themselves.
 A Loader can be active or inactive.   
 
