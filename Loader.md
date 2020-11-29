@@ -1,8 +1,8 @@
 # Loader  
 This mod is implemented by extending and tweaking the Vanilla functionalities of force loading, making it light and fast.  
-The Loader will keep an area of **5x5** chunks force loaded, that means that every game mechanics will remain active in that area.
+The Loader will keep an area of **5x5** chunks force loaded, that means that game mechanics such as random ticks and entities will remain active in that area. Keep in mind however that mob spawning occurs only when a player is in the loaded chunks, hence mobs do not spawn in loaded chunks if there is no player in range.
 It is not possible to place multiple Loaders in areas that overlap themselves.
-A Loader can be active or inactive.   
+A Loader can be active or inactive.    
 
 Data are stored on the physical server side, that means that in a multiplayer enviroment only the physical server will have stored the data of the chunks that need to be force loaded.  
 The path of the data is:  `mods/literally_chunk_loader/<WorldName>/chunks.data`
