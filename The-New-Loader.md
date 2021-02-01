@@ -27,5 +27,5 @@ The synthax is: <code>/lclocate *dimension*</code> where dimension: <code>overwo
 
 Keep in mind that the positions returned are *chunk positions*, thus identify the chunk position and not the actual block position of the Loader.
 
-<b>Important</b>
+<b>Important</b>  
 As explained in the migration guide, this command will identify only the loaders that have been placed in this version, and not on older versions.
